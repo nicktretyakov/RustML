@@ -1,0 +1,57 @@
+    Updating crates.io index
+     Locking 41 packages to highest compatible versions
+      Adding linfa v0.7.1 (available: v0.9.0)
+      Adding linfa-linear v0.7.1 (available: v0.9.0)
+      Adding ndarray v0.15.6 (available: v0.17.2)
+      Adding sprs v0.11.1 (available: v0.11.6)
+   Compiling autocfg v1.5.1
+   Compiling libc v0.2.191
+   Compiling proc-macro2 v1.0.107
+   Compiling cfg-if v1.0.5
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling zerocopy v0.8.66
+   Compiling num-traits v0.2.19
+   Compiling matrixmultiply v0.3.11
+   Compiling rawpointer v0.2.1
+   Compiling syn v2.0.119
+   Compiling num-complex v0.4.6
+   Compiling num-integer v0.1.47
+   Compiling getrandom v0.2.17
+   Compiling rand_core v0.6.4
+   Compiling approx v0.4.0
+   Compiling thiserror v1.0.69
+   Compiling ndarray v0.15.6
+   Compiling crossbeam-utils v0.8.23
+   Compiling anyhow v1.0.105
+   Compiling crossbeam-epoch v0.9.21
+   Compiling paste v1.0.15
+   Compiling crossbeam-deque v0.8.8
+   Compiling thiserror-impl v1.0.69
+   Compiling smallvec v1.16.6
+   Compiling linfa v0.7.1
+   Compiling rayon-core v1.13.0
+   Compiling rand_xoshiro v0.6.0
+   Compiling instant v0.1.13
+   Compiling either v1.19.0
+   Compiling sprs v0.11.1
+   Compiling linfa-linalg v0.1.0
+   Compiling rayon v1.12.0
+   Compiling ppv-lite86 v0.2.21
+   Compiling rand_chacha v0.3.1
+   Compiling rand v0.8.8
+   Compiling argmin-math v0.3.0
+   Compiling argmin v0.9.0
+   Compiling linfa-linear v0.7.1
+   Compiling tea_house_ml v0.1.0 (/mnt/samsung/curses/RustML/4_18_Взаимосвязи/Корреляция не означает причинность/tea_house_ml)
+warning: unused import: `TeaDataset`
+ --> src/main.rs:4:72
+  |
+4 | use tea_house_ml::{print_metric, tea_dataset, StandardizedLinfaEngine, TeaDataset, TeaHouseAnalyzer};
+  |                                                                        ^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `tea_house_ml` (bin "tea_house_ml") generated 1 warning (run `cargo fix --bin "tea_house_ml" -p tea_house_ml` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 17.20s
+     Running `target/debug/tea_house_ml`

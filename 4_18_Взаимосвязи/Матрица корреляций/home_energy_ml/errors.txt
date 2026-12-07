@@ -1,0 +1,80 @@
+    Updating crates.io index
+     Locking 72 packages to highest compatible versions
+      Adding linfa v0.7.1 (available: v0.9.0)
+      Adding linfa-linear v0.7.1 (available: v0.9.0)
+      Adding linfa-preprocessing v0.7.1 (available: v0.9.0)
+      Adding ndarray v0.15.6 (available: v0.17.2)
+      Adding sprs v0.11.1 (available: v0.11.6)
+   Compiling autocfg v1.5.1
+   Compiling libm v0.2.16
+   Compiling proc-macro2 v1.0.107
+   Compiling libc v0.2.191
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling cfg-if v1.0.5
+   Compiling num-traits v0.2.19
+   Compiling zerocopy v0.8.66
+   Compiling matrixmultiply v0.3.11
+   Compiling getrandom v0.2.17
+   Compiling rand_core v0.6.4
+   Compiling rawpointer v0.2.1
+   Compiling syn v2.0.119
+   Compiling num-integer v0.1.47
+   Compiling num-complex v0.4.6
+   Compiling approx v0.4.0
+   Compiling thiserror v1.0.69
+   Compiling encoding_index_tests v0.1.4
+   Compiling crossbeam-utils v0.8.23
+   Compiling ndarray v0.15.6
+   Compiling memchr v2.8.4
+   Compiling crossbeam-epoch v0.9.21
+   Compiling anyhow v1.0.105
+   Compiling indexmap v1.9.3
+   Compiling thiserror-impl v1.0.69
+   Compiling smallvec v1.16.6
+   Compiling paste v1.0.15
+   Compiling linfa v0.7.1
+   Compiling serde_core v1.0.229
+   Compiling either v1.19.0
+   Compiling crossbeam-deque v0.8.8
+   Compiling ppv-lite86 v0.2.21
+   Compiling aho-corasick v1.1.5
+   Compiling hashbrown v0.12.3
+   Compiling rand_chacha v0.3.1
+   Compiling rand v0.8.8
+   Compiling rayon-core v1.13.0
+   Compiling regex-syntax v0.8.12
+   Compiling sprs v0.11.1
+   Compiling argmin-math v0.3.0
+   Compiling rand_distr v0.4.3
+   Compiling linfa-linalg v0.1.0
+   Compiling regex-automata v0.4.19
+   Compiling itertools v0.10.5
+   Compiling encoding-index-singlebyte v1.20141219.5
+   Compiling encoding-index-korean v1.20141219.5
+   Compiling encoding-index-tradchinese v1.20141219.5
+   Compiling encoding-index-simpchinese v1.20141219.5
+   Compiling encoding-index-japanese v1.20141219.5
+   Compiling noisy_float v0.2.1
+   Compiling rand_xoshiro v0.6.0
+   Compiling syn v3.0.10
+   Compiling instant v0.1.13
+   Compiling tinyvec v1.13.3
+   Compiling serde v1.0.229
+   Compiling argmin v0.9.0
+   Compiling ndarray-stats v0.5.1
+   Compiling unicode-normalization v0.1.26
+   Compiling encoding v0.2.33
+   Compiling regex v1.13.2
+   Compiling ndarray-rand v0.14.0
+   Compiling csv-core v0.1.13
+   Compiling ryu v1.0.23
+   Compiling itoa v1.0.19
+   Compiling rayon v1.12.0
+   Compiling csv v1.4.0
+   Compiling linfa-preprocessing v0.7.1
+   Compiling serde_derive v1.0.229
+   Compiling linfa-linear v0.7.1
+   Compiling home_energy_ml v0.1.0 (/mnt/samsung/curses/RustML/4_18_Взаимосвязи/Матрица корреляций/home_energy_ml)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 31.45s
+     Running `target/debug/home_energy_ml`

@@ -1,0 +1,19 @@
+   Compiling watch_heatmap_ml v0.1.0 (/mnt/samsung/curses/RustML/4_18_Взаимосвязи/Тепловые карты корреляций)
+error[E0107]: missing generics for struct `Vec`
+   --> src/main.rs:363:13
+    |
+363 | let mut fb: Vec = Vec::with_capacity(w * h);
+    |             ^^^ expected at least 1 generic argument
+    |
+note: struct defined here, with at least 1 generic parameter: `T`
+   --> /home/n/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/vec/mod.rs:448:12
+    |
+448 | pub struct Vec<T, #[stable(feature = "allocator_api", since = "1.100.0")] A: Allocator = Global> {
+    |            ^^^ -
+help: add missing generic argument
+    |
+363 | let mut fb: Vec<T> = Vec::with_capacity(w * h);
+    |                +++
+
+For more information about this error, try `rustc --explain E0107`.
+error: could not compile `watch_heatmap_ml` (bin "watch_heatmap_ml") due to 1 previous error

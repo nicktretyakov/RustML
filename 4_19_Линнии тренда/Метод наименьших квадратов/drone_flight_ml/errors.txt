@@ -1,0 +1,3 @@
+   Compiling drone_flight_ml v0.1.0 (/mnt/samsung/curses/RustML/4_19_Линнии тренда/Метод наименьших квадратов/drone_flight_ml)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.27s
+     Running `target/debug/drone_flight_ml`

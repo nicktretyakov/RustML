@@ -1,0 +1,155 @@
+    Updating crates.io index
+     Locking 131 packages to highest compatible versions
+      Adding linfa v0.7.1 (available: v0.9.0)
+      Adding linfa-linear v0.7.1 (available: v0.9.0)
+      Adding ndarray v0.15.6 (available: v0.17.2)
+      Adding sprs v0.11.1 (available: v0.11.6)
+   Compiling autocfg v1.5.1
+   Compiling cfg-if v1.0.5
+   Compiling libc v0.2.191
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling pkg-config v0.3.34
+   Compiling num-traits v0.2.19
+   Compiling matrixmultiply v0.3.11
+   Compiling zerocopy v0.8.66
+   Compiling simd-adler32 v0.3.10
+   Compiling rawpointer v0.2.1
+   Compiling num-complex v0.4.6
+   Compiling getrandom v0.2.17
+   Compiling rand_core v0.6.4
+   Compiling num-integer v0.1.47
+   Compiling approx v0.4.0
+   Compiling syn v2.0.119
+   Compiling shlex v2.0.1
+   Compiling semver v1.0.28
+   Compiling find-msvc-tools v0.1.17
+   Compiling adler2 v2.0.1
+   Compiling thiserror v1.0.69
+   Compiling crc32fast v1.5.6
+   Compiling rustc_version v0.4.1
+   Compiling cc v1.13.0
+   Compiling ndarray v0.15.6
+   Compiling thiserror-impl v1.0.69
+   Compiling crossbeam-utils v0.8.23
+   Compiling freetype-sys v0.20.1
+   Compiling pathfinder_simd v0.5.7
+   Compiling miniz_oxide v0.9.1
+   Compiling yeslogic-fontconfig-sys v6.0.2
+   Compiling anyhow v1.0.105
+   Compiling crossbeam-epoch v0.9.21
+   Compiling flate2 v1.1.11
+   Compiling ppv-lite86 v0.2.21
+   Compiling rand_chacha v0.3.1
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling rand v0.8.8
+   Compiling libloading v0.8.9
+   Compiling crossbeam-deque v0.8.8
+   Compiling byteorder v1.5.1
+   Compiling bitflags v1.3.2
+   Compiling color_quant v1.1.0
+   Compiling option-ext v0.2.0
+   Compiling paste v1.0.15
+   Compiling dirs-sys v0.5.0
+   Compiling png v0.17.16
+   Compiling dlib v0.5.3
+   Compiling bytemuck v1.25.2
+   Compiling smallvec v1.16.6
+   Compiling once_cell v1.21.4
+   Compiling same-file v1.0.6
+   Compiling font-kit v0.14.3
+   Compiling linfa v0.7.1
+   Compiling weezl v0.1.12
+   Compiling jpeg-decoder v0.3.2
+   Compiling rayon-core v1.13.0
+   Compiling log v0.4.35
+   Compiling plotters-backend v0.3.7
+   Compiling pathfinder_geometry v0.5.1
+   Compiling gif v0.12.0
+   Compiling sprs v0.11.1
+   Compiling walkdir v2.5.1
+   Compiling image v0.24.9
+   Compiling argmin-math v0.3.0
+   Compiling dirs v6.0.0
+   Compiling rand_xoshiro v0.6.0
+   Compiling instant v0.1.13
+   Compiling lazy_static v1.5.1
+   Compiling float-ord v0.3.2
+   Compiling bitflags v2.13.2
+   Compiling iana-time-zone v0.1.65
+   Compiling chrono v0.4.45
+   Compiling plotters-bitmap v0.3.7
+   Compiling argmin v0.9.0
+   Compiling plotters-svg v0.3.7
+   Compiling linfa-linalg v0.1.0
+   Compiling either v1.19.0
+   Compiling ttf-parser v0.20.0
+   Compiling rayon v1.12.0
+   Compiling linfa-linear v0.7.1
+   Compiling plotters v0.3.7
+   Compiling elevator_rides_ml v0.1.0 (/mnt/samsung/curses/RustML/4_19_Линнии тренда/Построение линии аппроксимации/elevator_rides_ml)
+error[E0277]: `dyn LinearPredictor` cannot be shared between threads safely
+   --> src/main.rs:134:18
+    |
+134 |             .map(|&x| (x, predictor.predict(x)))
+    |              --- ----^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |              |   |
+    |              |   `dyn LinearPredictor` cannot be shared between threads safely
+    |              |   within this `{closure@src/main.rs:134:18: 134:22}`
+    |              required by a bound introduced by this call
+    |
+    = help: within `{closure@src/main.rs:134:18: 134:22}`, the trait `Sync` is not implemented for `dyn LinearPredictor`
+    = note: required because it appears within the type `&dyn LinearPredictor`
+note: required because `*predictor` is used within this closure
+   --> src/main.rs:134:27
+    |
+134 |             .map(|&x| (x, predictor.predict(x)))
+    |                           ^^^^^^^^^
+note: required by a bound in `rayon::iter::ParallelIterator::map`
+   --> /home/n/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rayon-1.12.0/src/iter/mod.rs:595:34
+    |
+357 | pub trait ParallelIterator: Sized + Send {
+...
+593 |     fn map<F, R>(self, map_op: F) -> Map<Self, F>
+594 |     where
+595 |         F: Fn(Self::Item) -> R + Sync + Send,
+    |                                  ^^^^ required by this bound in `ParallelIterator::map`
+
+error[E0277]: `dyn LinearPredictor` cannot be shared between threads safely
+   --> src/main.rs:132:44
+    |
+132 |           let line_points: Vec<(f64, f64)> = xs
+    |  ____________________________________________^
+133 | |             .par_iter()
+134 | |             .map(|&x| (x, predictor.predict(x)))
+    | |                  ---- within this `{closure@src/main.rs:134:18: 134:22}`
+135 | |             .collect();
+    | |______________________^ `dyn LinearPredictor` cannot be shared between threads safely
+    |
+    = help: within `{closure@src/main.rs:134:18: 134:22}`, the trait `Sync` is not implemented for `dyn LinearPredictor`
+help: the trait `rayon::iter::ParallelIterator` is conditionally implemented for `rayon::iter::Map<I, F>`
+   --> /home/n/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rayon-1.12.0/src/iter/map.rs:32:1
+    |
+ 32 | / impl<I, F, R> ParallelIterator for Map<I, F>
+ 33 | | where
+ 34 | |     I: ParallelIterator,
+ 35 | |     F: Fn(I::Item) -> R + Sync + Send,
+    | |                           ----   ---- unsatisfied requirement introduced here: `_: Send`
+    | |                           |
+    | |                           unsatisfied requirement introduced here: `_: Sync`
+ 36 | |     R: Send,
+    | |____________^
+    = note: required because it appears within the type `&dyn LinearPredictor`
+note: required because `*predictor` is used within this closure
+   --> src/main.rs:134:27
+    |
+134 |             .map(|&x| (x, predictor.predict(x)))
+    |                           ^^^^^^^^^
+    = note: required for `Map<Iter<'_, f64>, {closure@main.rs:134:18}>` to implement `rayon::iter::ParallelIterator`
+    = note: the full name for the type has been written to '/mnt/samsung/curses/RustML/4_19_Линнии тренда/Построение линии аппроксимации/elevator_rides_ml/target/debug/build/elevator_rides_ml/edec0ba357d05e39/out/elevator_rides_ml.long-type-8031996958808354065.txt'
+    = note: consider using `--verbose` to print the full type name to the console
+
+For more information about this error, try `rustc --explain E0277`.
+error: could not compile `elevator_rides_ml` (bin "elevator_rides_ml") due to 2 previous errors
