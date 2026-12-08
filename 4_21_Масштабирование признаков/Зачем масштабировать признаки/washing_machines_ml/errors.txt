@@ -1,0 +1,3 @@
+   Compiling washing_machines_ml v0.1.0 (/mnt/samsung/curses/RustML/4_21_Масштабирование признаков/Зачем масштабировать признаки/washing_machines_ml)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.84s
+     Running `target/debug/washing_machines_ml`

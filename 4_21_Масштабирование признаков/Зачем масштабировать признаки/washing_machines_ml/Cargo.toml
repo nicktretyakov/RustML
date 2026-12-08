@@ -1,0 +1,11 @@
+[package]
+name = "washing_machines_ml"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ndarray = "0.15"
+rayon = "1.10"
+linfa = "0.7"
+linfa-nn = "0.7"
+thiserror = "2.0"

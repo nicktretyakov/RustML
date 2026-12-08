@@ -1,0 +1,3 @@
+   Compiling dairy_cows_ml v0.1.0 (/mnt/samsung/curses/RustML/4_21_Масштабирование признаков/Стандартизация/dairy_cows_ml)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.03s
+     Running `target/debug/dairy_cows_ml`

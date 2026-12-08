@@ -1,0 +1,12 @@
+[package]
+name = "coffee_roaster_ml"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+linfa = "0.7.1"
+linfa-nn = "0.7.2"
+linfa-preprocessing = "0.7.1"
+ndarray = { version = "0.15.6", features = ["rayon"] }
+rayon = "1.10.0"
+thiserror = "1.0.69"

@@ -1,0 +1,12 @@
+[package]
+name = "dog_training_ml"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ndarray = "0.15"
+rand = "0.8"
+rand_chacha = "0.3"
+rayon = "1.10"
+linfa = "0.7"
+linfa-logistic = "0.7"

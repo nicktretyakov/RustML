@@ -1,0 +1,3 @@
+   Compiling ab_test_ml v0.1.0 (/mnt/samsung/curses/RustML/4_20_Сравнение групп/AB-тест/ab_test_ml)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.56s
+     Running `target/debug/ab_test_ml`

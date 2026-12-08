@@ -1,0 +1,54 @@
+    Updating crates.io index
+     Locking 45 packages to highest compatible versions
+      Adding linfa v0.7.1 (available: v0.9.0)
+      Adding linfa-logistic v0.7.1 (available: v0.9.0)
+      Adding ndarray v0.15.6 (available: v0.17.2)
+      Adding rand v0.8.8 (available: v0.10.4)
+      Adding rand_chacha v0.3.1 (available: v0.10.0)
+      Adding sprs v0.11.1 (available: v0.11.6)
+   Compiling autocfg v1.5.1
+   Compiling libc v0.2.191
+   Compiling cfg-if v1.0.5
+   Compiling zerocopy v0.8.66
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling num-traits v0.2.19
+   Compiling matrixmultiply v0.3.11
+   Compiling rawpointer v0.2.1
+   Compiling num-complex v0.4.6
+   Compiling getrandom v0.2.17
+   Compiling num-integer v0.1.47
+   Compiling rand_core v0.6.4
+   Compiling approx v0.4.0
+   Compiling ndarray v0.15.6
+   Compiling thiserror v1.0.69
+   Compiling syn v2.0.119
+   Compiling crossbeam-utils v0.8.23
+   Compiling anyhow v1.0.105
+   Compiling crossbeam-epoch v0.9.21
+   Compiling indexmap v1.9.3
+   Compiling paste v1.0.15
+   Compiling either v1.19.0
+   Compiling crossbeam-deque v0.8.8
+   Compiling hashbrown v0.12.3
+   Compiling thiserror-impl v1.0.69
+   Compiling smallvec v1.16.6
+   Compiling linfa v0.7.1
+   Compiling rayon-core v1.13.0
+   Compiling ppv-lite86 v0.2.21
+   Compiling sprs v0.11.1
+   Compiling itertools v0.10.5
+   Compiling rand_chacha v0.3.1
+   Compiling rand v0.8.8
+   Compiling rand_xoshiro v0.6.0
+   Compiling noisy_float v0.2.1
+   Compiling instant v0.1.13
+   Compiling argmin-math v0.3.0
+   Compiling ndarray-stats v0.5.1
+   Compiling rayon v1.12.0
+   Compiling argmin v0.9.0
+   Compiling linfa-logistic v0.7.1
+   Compiling dog_training_ml v0.1.0 (/mnt/samsung/curses/RustML/4_20_Сравнение групп/А вдруг это случайность?/dog_training_ml)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 17.54s
+     Running `target/debug/dog_training_ml`
