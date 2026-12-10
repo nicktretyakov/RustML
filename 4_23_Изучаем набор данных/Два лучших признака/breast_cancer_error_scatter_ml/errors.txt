@@ -1,0 +1,7 @@
+   Compiling breast_cancer_error_scatter_ml v0.1.0 (/mnt/samsung/curses/RustML/4_23_Изучаем набор данных/Два лучших признака/breast_cancer_error_scatter_ml)
+    Finished `release` profile [optimized] target(s) in 4.24s
+     Running `target/release/breast_cancer_error_scatter_ml data/breast_cancer.csv custom_scatter.png`
+
+thread 'main' (33761) panicked at /home/n/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/plotters-0.3.7/src/style/font/mod.rs:75:9:
+The font implementation is unable to draw text
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

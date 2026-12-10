@@ -1,0 +1,3 @@
+   Compiling breast_cancer_corr_ml v0.1.0 (/mnt/samsung/curses/RustML/4_23_Изучаем набор данных/Признаки и целевая переменная/breast_cancer_corr_ml)
+    Finished `release` profile [optimized] target(s) in 1.53s
+     Running `target/release/breast_cancer_corr_ml`
